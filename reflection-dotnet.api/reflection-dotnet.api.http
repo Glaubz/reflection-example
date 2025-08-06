@@ -1,0 +1,6 @@
+@reflection_dotnet.api_HostAddress = http://localhost:5185
+
+GET {{reflection_dotnet.api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
